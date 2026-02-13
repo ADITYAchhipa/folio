@@ -1,51 +1,23 @@
 [
   {
     "id": 1,
-    "title": "Danfo — GOOGLE FONTS COMMISSIONED TYPEFACE",
-    "role": "Art Direction / <br /> Creative Development",
-    "description": "Danfo is a typeface designed for Google Fonts. It is a modern, geometric typeface with a strong presence.",
-    "link": "https://www.afrotype.com/danfo"
+    "title": "Meetio — REAL-TIME MESSAGING PLATFORM",
+    "role": "Backend Development",
+    "description": "Real-time chat application built with scalable backend architecture.",
+    "link": "https://github.com/ADITYAchhipa/chatApp"
   },
   {
     "id": 2,
-    "title": "PITH AFRICA — CUSTOM E-COMM EXPERIENCE",
-    "role": "Art Direction / <br /> E-Commerce Development",
-    "description": "Pith Africa is a fashion brand with a tailored e-commerce platform designed for immersive shopping experiences.",
-    "link": "https://www.pithafrica.com/"
+    "title": "GreenCart — SCALABLE E-COMMERCE BACKEND SYSTEM",
+    "role": "Backend Architecture",
+    "description": "Robust e-commerce backend with optimized database and REST APIs.",
+    "link": "https://github.com/ADITYAchhipa/GreenCart"
   },
   {
     "id": 3,
-    "title": "STUDIO NULL — RADIO NULL REWIND 2022",
-    "role": "Art Direction / <br /> Creative Development",
-    "description": "A year-end editorial experience by Studio Null, blending design, music, and interactive storytelling.",
-    "link": "https://2022.madebynull.com/"
-  },
-  {
-    "id": 4,
-    "title": "GRP 256 — FOLIO FOR VISUAL DESIGNER",
-    "role": "3D Exploration / <br /> Creative Development",
-    "description": "GRP 256 is a 3D-driven digital portfolio designed for showcasing the works of visual designer Fayemi.",
-    "link": "https://fayemi.design/"
-  },
-  {
-    "id": 5,
-    "title": "TERMINAL DASH — WEB-BASED GAME",
-    "role": "GAME (WEB) / <br /> Creative Development",
-    "description": "Terminal Dash is a web-based game designed to test your typing skills and improve your speed.",
-    "link": "https://paystack.com/terminal/dash/"
-  },
-  {
-    "id": 6,
-    "title": "Tac — GOOGLE FONTS COMMISSIONED TYPEFACE",
-    "role": "Art Direction / <br /> Creative Development",
-    "description": "Tac is a typeface designed for Google Fonts. It is a modern, geometric typeface with a strong presence.",
-    "link": "https://www.afrotype.com/tac"
-  },
-  {
-    "id": 7,
-    "title": "KORTY EO — A FANSITE FOR KORTY",
-    "role": "ART DIRECTION / <br /> Creative Development",
-    "description": "Korty EO is a fansite for Korty, a Nigerian artist.",
-    "link": "https://kortyeo.madebynull.com/"
+    "title": "REAL-TIME LANGUAGE TRANSLATION SYSTEM",
+    "role": "Backend & API Development",
+    "description": "Scalable real-time translation system using modern backend technologies.",
+    "link": "https://github.com/ADITYAchhipa/Lingo.dev-Project"
   }
 ]
